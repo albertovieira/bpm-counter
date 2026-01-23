@@ -19,7 +19,7 @@ export function BPMDisplay({ bpm }: BPMDisplayProps) {
                         transition={{ type: "spring", stiffness: 300, damping: 20 }}
                         className="flex flex-col items-center"
                     >
-                        <h1 className="text-[12rem] font-bold leading-none tracking-tighter text-white drop-shadow-2xl">
+                        <h1 className="text-9xl md:text-[12rem] font-[family-name:var(--font-barlow-thin)] leading-none tracking-tighter text-white drop-shadow-2xl">
                             {bpm}
                         </h1>
                         <p className="text-xl font-light text-white/50 tracking-[0.5em] uppercase mt-4">

@@ -43,7 +43,7 @@ export function LavaBackground({ bpm }: LavaBackgroundProps) {
 
             {/* Moving Blobs */}
             <motion.div
-                className="absolute top-[-20%] left-[-20%] w-[70%] h-[70%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
+                className="absolute top-[-50%] left-[-50%] w-[180%] h-[150%] md:top-[-20%] md:left-[-20%] md:w-[70%] md:h-[70%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
                 style={{ backgroundColor: colors[0] }}
                 animate={{
                     x: [0, 100, -50, 0],
@@ -58,7 +58,7 @@ export function LavaBackground({ bpm }: LavaBackgroundProps) {
             />
 
             <motion.div
-                className="absolute top-[20%] right-[-10%] w-[60%] h-[60%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
+                className="absolute top-[10%] right-[-50%] w-[160%] h-[140%] md:top-[20%] md:right-[-10%] md:w-[60%] md:h-[60%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
                 style={{ backgroundColor: colors[1] }}
                 animate={{
                     x: [0, -70, 30, 0],
@@ -73,7 +73,7 @@ export function LavaBackground({ bpm }: LavaBackgroundProps) {
             />
 
             <motion.div
-                className="absolute bottom-[-10%] left-[20%] w-[80%] h-[80%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
+                className="absolute bottom-[-50%] left-[-20%] w-[180%] h-[160%] md:bottom-[-10%] md:left-[20%] md:w-[80%] md:h-[80%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
                 style={{ backgroundColor: colors[2] }}
                 animate={{
                     x: [0, 50, -60, 0],
