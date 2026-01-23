@@ -24,6 +24,11 @@ export function useBPM(): UseBPMReturn {
   }, []);
 
   const tap = useCallback(() => {
+    // Haptic feedback
+    if (typeof navigator !== "undefined" && navigator.vibrate) {
+      navigator.vibrate(10);
+    }
+
     const now = Date.now();
     const taps = tapsRef.current;
 
