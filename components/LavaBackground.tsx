@@ -43,45 +43,45 @@ export function LavaBackground({ bpm }: LavaBackgroundProps) {
 
             {/* Moving Blobs */}
             <motion.div
-                className="absolute top-[-50%] left-[-50%] w-[180%] h-[150%] md:top-[-20%] md:left-[-20%] md:w-[70%] md:h-[70%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
+                className="absolute top-[-20%] left-[-30%] w-[120%] h-[100%] md:top-[-20%] md:left-[-20%] md:w-[70%] md:h-[70%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
                 style={{ backgroundColor: colors[0] }}
                 animate={{
-                    x: [0, 100, -50, 0],
-                    y: [0, -100, 50, 0],
-                    scale: [1, 1.2, 0.9, 1],
+                    x: [0, 60, -30, 0],
+                    y: [0, -60, 40, 0],
+                    scale: [1, 1.1, 0.9, 1],
                 }}
                 transition={{
-                    duration: 20 / speedMultiplier,
+                    duration: 18 / speedMultiplier,
                     repeat: Infinity,
                     ease: "easeInOut",
                 }}
             />
 
             <motion.div
-                className="absolute top-[10%] right-[-50%] w-[160%] h-[140%] md:top-[20%] md:right-[-10%] md:w-[60%] md:h-[60%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
+                className="absolute top-[10%] right-[-20%] w-[110%] h-[90%] md:top-[20%] md:right-[-10%] md:w-[60%] md:h-[60%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
                 style={{ backgroundColor: colors[1] }}
                 animate={{
-                    x: [0, -70, 30, 0],
-                    y: [0, 80, -40, 0],
+                    x: [0, -50, 40, 0],
+                    y: [0, 60, -30, 0],
                     scale: [1, 1.1, 0.8, 1],
                 }}
                 transition={{
-                    duration: 25 / speedMultiplier,
+                    duration: 22 / speedMultiplier,
                     repeat: Infinity,
                     ease: "easeInOut",
                 }}
             />
 
             <motion.div
-                className="absolute bottom-[-50%] left-[-20%] w-[180%] h-[160%] md:bottom-[-10%] md:left-[20%] md:w-[80%] md:h-[80%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
+                className="absolute bottom-[-30%] left-[0%] w-[130%] h-[110%] md:bottom-[-10%] md:left-[20%] md:w-[80%] md:h-[80%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
                 style={{ backgroundColor: colors[2] }}
                 animate={{
-                    x: [0, 50, -60, 0],
-                    y: [0, -40, 60, 0],
-                    scale: [1, 1.3, 0.9, 1],
+                    x: [0, 40, -50, 0],
+                    y: [0, -50, 40, 0],
+                    scale: [1, 1.2, 0.9, 1],
                 }}
                 transition={{
-                    duration: 30 / speedMultiplier,
+                    duration: 26 / speedMultiplier,
                     repeat: Infinity,
                     ease: "easeInOut",
                 }}
