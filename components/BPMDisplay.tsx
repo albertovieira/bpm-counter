@@ -13,11 +13,11 @@ export function BPMDisplay({ bpm }: BPMDisplayProps) {
                 {bpm ? (
                     <motion.div
                         key="bpm-value"
-                        initial={{ opacity: 0, scale: 0.8, filter: "blur(10px)" }}
-                        animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}
-                        exit={{ opacity: 0, scale: 1.2, filter: "blur(10px)" }}
+                        initial={{ opacity: 0, scale: 0.8 }}
+                        animate={{ opacity: 1, scale: 1 }}
+                        exit={{ opacity: 0, scale: 1.2 }}
                         transition={{ type: "spring", stiffness: 300, damping: 20 }}
-                        className="flex flex-col items-center"
+                        className="flex flex-col items-center will-change-transform"
                     >
                         <h1 className="text-9xl md:text-[12rem] font-[family-name:var(--font-barlow-thin)] leading-none tracking-tighter text-white drop-shadow-2xl">
                             {bpm}

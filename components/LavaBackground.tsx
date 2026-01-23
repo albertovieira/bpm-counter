@@ -43,7 +43,7 @@ export function LavaBackground({ bpm }: LavaBackgroundProps) {
 
             {/* Moving Blobs */}
             <motion.div
-                className="absolute top-[-20%] left-[-30%] w-[120%] h-[100%] md:top-[-20%] md:left-[-20%] md:w-[70%] md:h-[70%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
+                className="absolute top-[-20%] left-[-30%] w-[120%] h-[100%] md:top-[-20%] md:left-[-20%] md:w-[70%] md:h-[70%] rounded-full opacity-60 mix-blend-screen filter blur-[40px] md:blur-[80px] will-change-transform"
                 style={{ backgroundColor: colors[0] }}
                 animate={{
                     x: [0, 60, -30, 0],
@@ -58,7 +58,7 @@ export function LavaBackground({ bpm }: LavaBackgroundProps) {
             />
 
             <motion.div
-                className="absolute top-[10%] right-[-20%] w-[110%] h-[90%] md:top-[20%] md:right-[-10%] md:w-[60%] md:h-[60%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
+                className="absolute top-[10%] right-[-20%] w-[110%] h-[90%] md:top-[20%] md:right-[-10%] md:w-[60%] md:h-[60%] rounded-full opacity-60 mix-blend-screen filter blur-[40px] md:blur-[80px] will-change-transform"
                 style={{ backgroundColor: colors[1] }}
                 animate={{
                     x: [0, -50, 40, 0],
@@ -73,7 +73,7 @@ export function LavaBackground({ bpm }: LavaBackgroundProps) {
             />
 
             <motion.div
-                className="absolute bottom-[-30%] left-[0%] w-[130%] h-[110%] md:bottom-[-10%] md:left-[20%] md:w-[80%] md:h-[80%] rounded-full opacity-60 mix-blend-screen filter blur-[80px]"
+                className="absolute bottom-[-30%] left-[0%] w-[130%] h-[110%] md:bottom-[-10%] md:left-[20%] md:w-[80%] md:h-[80%] rounded-full opacity-60 mix-blend-screen filter blur-[40px] md:blur-[80px] will-change-transform"
                 style={{ backgroundColor: colors[2] }}
                 animate={{
                     x: [0, 40, -50, 0],
@@ -87,8 +87,8 @@ export function LavaBackground({ bpm }: LavaBackgroundProps) {
                 }}
             />
 
-            {/* Overlay to smooth things out further if needed */}
-            <div className="absolute inset-0 bg-black/10 backdrop-blur-[1px]" />
+            {/* Subtle overlay without backdrop-blur */}
+            <div className="absolute inset-0 bg-black/5" />
         </div>
     );
 }
